@@ -27,11 +27,11 @@ export default function PrivacyPolicy() {
         <h2>2. What data we collect</h2>
         <ul>
           <li>
-            <strong>Data you send us</strong> — your name, email address, phone number, company and the content of
+            <strong>Data you send us:</strong> your name, email address, phone number, company and the content of
             your message when you email us.
           </li>
           <li>
-            <strong>Technical data</strong> — IP address, browser type, device and pages visited, collected
+            <strong>Technical data:</strong> IP address, browser type, device and pages visited, collected
             automatically by our hosting provider for security and to keep the site working.
           </li>
         </ul>
@@ -39,10 +39,10 @@ export default function PrivacyPolicy() {
 
         <h2>3. Why we use it and our legal basis</h2>
         <ul>
-          <li>To reply to your enquiry and prepare an offer — steps before a contract (Art. 6(1)(b) GDPR).</li>
-          <li>To provide services we have agreed with you — performance of a contract (Art. 6(1)(b)).</li>
-          <li>To keep the website secure and working — our legitimate interest (Art. 6(1)(f)).</li>
-          <li>To meet accounting and other legal duties — legal obligation (Art. 6(1)(c)).</li>
+          <li>To reply to your enquiry and prepare an offer, as steps before a contract (Art. 6(1)(b) GDPR).</li>
+          <li>To provide services we have agreed with you, as performance of a contract (Art. 6(1)(b)).</li>
+          <li>To keep the website secure and working, based on our legitimate interest (Art. 6(1)(f)).</li>
+          <li>To meet accounting and other legal duties, as a legal obligation (Art. 6(1)(c)).</li>
         </ul>
 
         <h2>4. Cookies</h2>
@@ -53,8 +53,8 @@ export default function PrivacyPolicy() {
 
         <h2>5. Who we share data with</h2>
         <p>
-          We share data only with service providers who help us run the business — for example website hosting and
-          email providers — and only as much as they need. Some providers may process data outside the European
+          We share data only with service providers who help us run the business, for example website hosting and
+          email providers, and only as much as they need. Some providers may process data outside the European
           Economic Area; where they do, we rely on safeguards such as the European Commission&apos;s Standard
           Contractual Clauses. We never sell personal data.
         </p>
@@ -77,8 +77,8 @@ export default function PrivacyPolicy() {
         <p>
           To use any of these rights, email{" "}
           <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>. You can also complain to a data protection
-          authority — in Latvia, the Data State Inspectorate (Datu valsts inspekcija), or the authority in the EU
-          country where you live.
+          authority: the Data State Inspectorate (Datu valsts inspekcija) in Latvia, or the authority in the EU country
+          where you live.
         </p>
 
         <h2>8. Changes to this policy</h2>

@@ -6,12 +6,12 @@ import Footer from "@/components/Footer";
 import siteConfig from "@/site.config";
 
 const description =
-  "Marketing, SEO, telemarketing, customer service and web development for online businesses and marketplaces — delivered in agile sprints.";
+  "Marketing, SEO, telemarketing, customer service and web development for online businesses and marketplaces, delivered in agile sprints.";
 
 export const metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} — Digital services for online businesses`,
+    default: `${siteConfig.name} | Digital services for online businesses`,
     template: `%s · ${siteConfig.name}`,
   },
   description,
@@ -19,7 +19,7 @@ export const metadata = {
   openGraph: {
     type: "website",
     siteName: siteConfig.name,
-    title: `${siteConfig.name} — Digital services for online businesses`,
+    title: `${siteConfig.name} | Digital services for online businesses`,
     description,
     url: siteConfig.url,
   },

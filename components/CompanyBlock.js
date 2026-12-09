@@ -8,7 +8,7 @@ export default function CompanyBlock() {
       </p>
       <p>
         Registration number:{" "}
-        {siteConfig.registrationNumber || "registration in progress — will be published here once completed"}
+        {siteConfig.registrationNumber || "registration in progress, will be published here once completed"}
       </p>
       <p>Registered office: {siteConfig.registeredOffice || "to be published once registration is completed"}</p>
       <p>

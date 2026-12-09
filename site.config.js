@@ -1,5 +1,5 @@
 // =====================================================================
-// COMPANY DETAILS — the only file to edit for name, email and legal info.
+// COMPANY DETAILS: the only file to edit for name, email and legal info.
 //
 // When the Latvian registration is completed:
 //   1. Fill in registrationNumber (11 digits, as shown in the Register of
