@@ -11,12 +11,12 @@
 // =====================================================================
 
 const siteConfig = {
-  name: "Tram Informācija Tehnoloģijas",
+  name: "Tram Informācija Tehnoloģijas PVT. LTD.",
   shortName: "Tram IT",
   email: "support.tit27@gmail.com",
 
-  registrationNumber: "", // e.g. "40203xxxxxx"
-  registeredOffice: "", // e.g. "Street 00-0, Riga, LV-0000, Latvia"
+  registrationNumber: "4000321497122", // e.g. "40203xxxxxx"
+  registeredOffice: "Brīvības iela 73-5, Riga, LV-1011, Latvia", // e.g. "Street 00-0, Riga, LV-0000, Latvia"
 
   // Live address of the site (used for SEO tags and the sitemap).
   url: "https://tram-infotech.vercel.app",
